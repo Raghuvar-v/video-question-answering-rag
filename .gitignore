@@ -1,4 +1,6 @@
+__pycache__/*
 sample_audios/*
 sample_videos/*
 jsons/*
 embeddings.joblib
+prompt.txt
