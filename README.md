@@ -12,12 +12,12 @@ This project allows users to query video content using natural language. It proc
 
 ## Tech Stack
 
-Python
-Whisper (base)
-bge-m3 embeddings
-Cosine similarity
-Joblib
-LLaMA 3.2
+*Python
+*Whisper (base)
+*bge-m3 embeddings
+*Cosine similarity
+*Joblib
+*LLaMA 3.2
 
 ---
 
