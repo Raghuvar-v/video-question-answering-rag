@@ -16,12 +16,12 @@ def create_embedding(text_list):
 # a=create_embedding("cat sat on the mat")
 # print(a)
 
-jsons = os.listdir("jsons")
+jsons = os.listdir("data/jsons")
 my_dict=[]
 chunk_id = 0
 
 for json_file in jsons:
-    with open(f"jsons/{json_file}")as f:
+    with open(f"data/jsons/{json_file}")as f:
         content = json.load(f)
     print(f"Creating embeddings for {json_file}")
     embeddings = create_embedding([c['text'] for c in content['chunks']])
@@ -37,5 +37,5 @@ df = pd.DataFrame.from_records(my_dict)
 
 # Saving the dataframe using Jobllib
 
-joblib.dump(df, 'embeddings.joblib')
+joblib.dump(df, 'embeddings/embeddings.joblib')
 

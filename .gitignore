@@ -1,6 +1,7 @@
 __pycache__/*
-sample_audios/*
-sample_videos/*
-jsons/*
-embeddings.joblib
+data/sample_videos/*
+data/sample_audios/*
+data/jsons/*
+embeddings/*
 prompt.txt
+response.txt
