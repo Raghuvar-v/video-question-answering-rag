@@ -87,11 +87,11 @@ python process_json.py --query "Your question here"
 
 ## Example
 
-Input Query:
+### Input Query:
 
 What is the main topic of the video?
 
-Output:
+### Output:
 
 The video discusses ...
 
@@ -100,20 +100,20 @@ The video discusses ...
 
 
 ## Features
-Audio-based video understanding
-Semantic search
-Context-aware answers
-Fast retrieval
-Precomputed embeddings
+- Audio-based video understanding
+- Semantic search
+- Context-aware answers
+- Fast retrieval
+- Precomputed embeddings
 
 ---
 
 ## Future Improvements
 
-Add FAISS / Pinecone
-Improve chunking with timestamps
-Build UI (Streamlit / React)
-Add multilingual support
+- Add FAISS / Pinecone
+- Improve chunking with timestamps
+- Build UI (Streamlit / React)
+- Add multilingual support
 
 ---
 
